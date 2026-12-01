@@ -61,7 +61,7 @@ GOLD_SQL: dict[str, str | None] = {
         "SELECT t.tag, COUNT(*) AS tag_count "
         "FROM tags t "
         "JOIN movies m ON t.movieId = m.movieId "
-        "WHERE m.title = 'The Matrix (1999)' "
+        "WHERE m.title = 'Matrix, The (1999)' "
         "GROUP BY t.tag "
         "ORDER BY tag_count DESC, t.tag ASC "
         "LIMIT 3;"
